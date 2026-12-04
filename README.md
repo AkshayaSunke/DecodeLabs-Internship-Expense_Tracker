@@ -1,4 +1,4 @@
-# DecodeLabs-Internship
+
 
 ## Expense Tracker 
 
@@ -131,6 +131,4 @@ This project helped in understanding:
 
 Akshaya Sunke
 
-## Internship
 
-DecodeLabs Python Internship Project 
